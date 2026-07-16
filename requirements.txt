@@ -21,3 +21,4 @@ langchain-huggingface
 
 # Environment variables
 python-dotenv
+langchain-ollama
